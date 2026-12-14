@@ -148,12 +148,12 @@ infocards.forEach((card,index) => {
       const image = infos[index].images[index2];
       const content = `
         <h2 class="title">${topic}</h2>
-        <img src="/images/${image}.png" alt="" class="topicIcon">
+        <img src="./images/${image}.png" alt="" class="topicIcon">
       `;
 
       if (link) {
         topicCards.insertAdjacentHTML("beforeend", `
-          <a class="linkCard" href="/Topics/${link}">
+          <a class="linkCard" href="./Topics/${link}">
             ${content}
           </a>`);
       } else {
