@@ -131,22 +131,50 @@ function getRandomIntInclusive(min, max) {
 let factno =getRandomIntInclusive(0,50);
 boardtext.textContent=facts[factno];
 
+function closeTopicLinks() {
+  topicLinks.style.display = "none";
+  document.body.style.overflow = "";
+}
+
 infocards.forEach((card,index) => {
   card.onclick = function () {
     topicLinks.style.display = "flex";
+    document.body.style.overflow = "hidden";
     topicTitle.textContent = infos[index].title;
-     topicCards.innerHTML=""
-    infos[index].topics.forEach((topic,index2)=>{
-        topicCards.insertAdjacentHTML("beforeend",`
-          <div class="linkCard" onclick="window.location.href='/Topics/${infos[index].links[index2]}'">
-              <h2 class="title">${infos[index].topics[index2]}</h2>
-              <img src="../images/${infos[index].images[index2]}.png" alt="topic icon" class="topicIcon">
-            </div>`);
-})
+    topicCards.innerHTML = "";
+
+    infos[index].topics.forEach((topic,index2) => {
+      const link = infos[index].links[index2];
+      const image = infos[index].images[index2];
+      const content = `
+        <h2 class="title">${topic}</h2>
+        <img src="/images/${image}.png" alt="" class="topicIcon">
+      `;
+
+      if (link) {
+        topicCards.insertAdjacentHTML("beforeend", `
+          <a class="linkCard" href="/Topics/${link}">
+            ${content}
+          </a>`);
+      } else {
+        topicCards.insertAdjacentHTML("beforeend", `
+          <div class="linkCard" aria-disabled="true">
+            ${content}
+          </div>`);
+      }
+    });
   };
 });
 
-backBtn.onclick = function () {
-  topicLinks.style.display = "none";
+backBtn.onclick = closeTopicLinks;
+
+topicLinks.onclick = function (event) {
+  if (event.target === topicLinks) closeTopicLinks();
 };
+
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape" && topicLinks.style.display === "flex") {
+    closeTopicLinks();
+  }
+});
 
