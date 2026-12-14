@@ -69,8 +69,8 @@ const infos = [
       "how to introduce new foods",
       "treats"
     ],
-    links: [],
-    state: "not live yet"
+    links: ["dietGuidelines.html"],
+    images:["dietICON","underconstruction","underconstruction","underconstruction","underconstruction","underconstruction","underconstruction","underconstruction",]
   },
   {
     title: "Training",
@@ -81,7 +81,7 @@ const infos = [
       "how to spin train your parrot"
     ],
     links: [],
-    state: "not live yet"
+    images: ["underconstruction","underconstruction","underconstruction","underconstruction",]
   },
   {
     title: "Enrichment",
@@ -94,7 +94,7 @@ const infos = [
       "easy diy chewing toys"
     ],
     links: [],
-    state: "not live yet"
+    images: ["underconstruction","underconstruction","underconstruction","underconstruction","underconstruction","underconstruction",]
   },
   {
     title: "Behaviors",
@@ -105,7 +105,7 @@ const infos = [
       "hormonal behavior"
     ],
     links: [],
-    state: "not live yet"
+    images: ["underconstruction","underconstruction","underconstruction","underconstruction",]
   },
   {
     title: "Awareness",
@@ -120,7 +120,7 @@ const infos = [
       "beak and nail maintenance"
     ],
     links: [],
-    state: "not live yet"
+    images: ["underconstruction","underconstruction","underconstruction","underconstruction","underconstruction","underconstruction","underconstruction","underconstruction"]
   }
 ];
 
@@ -136,10 +136,13 @@ infocards.forEach((card,index) => {
     topicLinks.style.display = "flex";
     topicTitle.textContent = infos[index].title;
      topicCards.innerHTML=""
-//     infos[index].topics.forEach((topic,index2)=>{
-//     topicCards.insertAdjacentHTML("beforeend",`<a>${topic}</a>`)
-  
-// })
+    infos[index].topics.forEach((topic,index2)=>{
+        topicCards.insertAdjacentHTML("beforeend",`
+          <div class="linkCard" onclick="window.location.href='/Topics/${infos[index].links[index2]}'">
+              <h2 class="title">${infos[index].topics[index2]}</h2>
+              <img src="../images/${infos[index].images[index2]}.png" alt="topic icon" class="topicIcon">
+            </div>`);
+})
   };
 });
 
