@@ -49,7 +49,7 @@ const facts = ["Parrots have four toes on each foot—two pointing forward and t
   "The association between pirates and parrots stems from 17th and 18th-century sailors acquiring tropical birds in the Americas to sell as exotic goods back in Europe.",
   "A Major Mitchell's Cockatoo named Cookie lived to be 83 years old at Chicago's Brookfield Zoo, making him one of the oldest recorded birds."];
 
-const boardtext = document.querySelector("#board h2");
+const boardtext = document.querySelector("#board .boardPrompt");
 const topicLinks = document.querySelector("#topicLinks");
 const backBtn = document.querySelector("#back");
 const topicTitle = document.querySelector("#topicTitle");
@@ -147,7 +147,7 @@ infocards.forEach((card,index) => {
       const link = infos[index].links[index2];
       const image = infos[index].images[index2];
       const content = `
-        <h2 class="title">${topic}</h2>
+        <h3 class="title">${topic}</h3>
         <img src="./images/${image}.png" alt="" class="topicIcon">
       `;
 
@@ -177,4 +177,3 @@ document.addEventListener("keydown", function (event) {
     closeTopicLinks();
   }
 });
-

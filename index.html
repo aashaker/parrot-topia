@@ -4,26 +4,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore clear, practical parrot care guides covering diet, training, enrichment, behavior, and health awareness." />
   <link rel="stylesheet" href="./style.css" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Badeen+Display&display=swap" rel="stylesheet" />
 
-  <title>Parrot-topia Homepage</title>
+  <title>Parrot-topia | Practical Parrot Care Guides</title>
 </head>
 
-<body>
+<body id="top">
 
   <div id="topicLinks" class="scale-up-center ">
         <div id="links">
           <div id="popupnav">
             <button id="back">back</button>
-            <h1 id="topicTitle">Diet and nutrion</h1>
+            <h2 id="topicTitle">Diet and nutrition</h2>
           </div>
           <div id="topics">
             <div class="linkCard" onclick="window.location.href=`test`">
-              <h1 class="title">title</h1>
+              <h3 class="title">title</h3>
               <img src="./images/dietICON.png" alt="topic icon" class="topicIcon">
             </div>
             
@@ -34,118 +35,160 @@
 
   </div>
 
-  <nav>
-    <div>
-      <img id="navLogo" src="./images/parrot-foot.png" alt="parrot foot logo" />
-      <h3 class="badeen" id="navTitle">Parrot-topia</h3>
-    </div>
-    <div>
-      <a href="#banner">Banner</a>
-      <a href="#cardsParent">Topics</a>
-      <a href="#boardParent">Facts</a>
-    </div>
-  </nav>
-
-
-  <div id="banner">
-    <div id="part1">
-      <p>welcome to</p>
-      <h1 class="badeen">Parrot-topia</h1>
-      <p>
-        your feathered pals wants and needs <br />explaind and simplified tobe
-        understood
-      </p>
-      <div id="btnParent">
-        <button class="mainBtn">Start reading</button>
-        <button>useless tbh</button>
+  <header>
+    <nav aria-label="Main navigation">
+      <div>
+        <img id="navLogo" src="./images/parrot-foot.png" alt="" />
+        <span class="badeen" id="navTitle">Parrot-topia</span>
       </div>
-    </div>
-
-
-
-    <div class="part2parent">
-
-      <div id="part2">
-        <img src="./images/feathered-pals.jpeg" id="pals" alt="feathered pals preening" class=""/>
+      <div>
+        <a href="#banner">Home</a>
+        <a href="#Topics">Topics</a>
+        <a href="#boardParent">Facts</a>
       </div>
-    </div>
-  </div>
+    </nav>
 
-  <div id="cardsParent">
-    <div class="cardparent2">
-      <div class="cards">
-        <div class="cardimgparent">
-          <img class="widthimg cardIMG" src="./images/veggies.jpeg" alt="a parrot doing tricks" />
+
+    <div id="banner">
+      <div id="part1">
+        <p>welcome to</p>
+        <h1 class="badeen">Parrot-topia</h1>
+        <p>
+          your feathered pals wants and needs <br />explaind and simplified tobe
+          understood
+        </p>
+        <div id="btnParent">
+          <button class="mainBtn" onclick="window.location.href='./#Topics'">Start reading</button>
+          <button onclick="window.location.href='./#about'">About</button>
         </div>
-        <div class="cardTXT">
-          <h1>veggies<br />and diet</h1>
-          <button>Read more</button>
+      </div>
+
+
+
+      <div class="part2parent">
+
+        <div id="part2">
+          <img src="./images/feathered-pals.jpeg" id="pals" alt="Two parrots preening together" />
         </div>
       </div>
     </div>
+  </header>
 
-    <div class="cardparent2">
-      <div class="cards">
-        <div class="cardimgparent">
-          <img class="cardIMG" src="./images/stripper.jpeg" alt="a parrot doing tricks" />
-        </div>
-        <div class="cardTXT">
-          <h1>trick<br />training</h1>
-          <button>Start training</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="cardparent2">
-      <div class="cards">
-        <div class="cardimgparent">
-          <img class="widthimg cardIMG" src="./images/foraging.jpeg" alt="a parrot doing tricks" />
-        </div>
-        <div class="cardTXT">
-          <h1>foraging and enrichment</h1>
-          <button>Read more</button>
+  <main>
+    <section id="Topics" aria-label="Parrot care topics">
+      <div class="cardparent2">
+        <div class="cards">
+          <div class="cardimgparent">
+            <img class="widthimg cardIMG" src="./images/veggies.jpeg" alt="Fresh vegetables for a parrot's diet" />
+          </div>
+          <div class="cardTXT">
+            <h2>veggies<br />and diet</h2>
+            <button>Read more</button>
+          </div>
         </div>
       </div>
-    </div>
 
-    <div class="cardparent2">
-      <div class="cards">
-        <div class="cardimgparent">
-          <img class="widthimg cardIMG" src="./images/preeningBuddy.jpg" alt="a parrot doing tricks" />
-        </div>
-        <div class="cardTXT">
-          <h1>behaviours</h1>
-          <button>Read more</button>
-        </div>
-      </div>
-    </div>
-
-     <div class="cardparent2">
-      <div class="cards">
-        <div class="cardimgparent">
-          <img class="widthimg cardIMG" src="./images/sickBuddy.jpg" alt="a parrot doing tricks" style="width:100%;height: auto;"/>
-        </div>
-        <div class="cardTXT">
-          <h1>Awareness concerns</h1>
-          <button>Read more</button>
+      <div class="cardparent2">
+        <div class="cards">
+          <div class="cardimgparent">
+            <img class="cardIMG" src="./images/stripper.jpeg" alt="Parrot learning a trick" />
+          </div>
+          <div class="cardTXT">
+            <h2>trick<br />training</h2>
+            <button>Start training</button>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
 
-
-
-  <div id="section2">
-    <div id="boardParent">
-      <div id="board">
-        <h1>Random funfact</h1>
-        <h2>Did you know that, training your parrot helps with</h2>
+      <div class="cardparent2">
+        <div class="cards">
+          <div class="cardimgparent">
+            <img class="widthimg cardIMG" src="./images/foraging.jpeg" alt="Parrot exploring a foraging activity" />
+          </div>
+          <div class="cardTXT">
+            <h2>foraging and enrichment</h2>
+            <button>Read more</button>
+          </div>
+        </div>
       </div>
+
+      <div class="cardparent2">
+        <div class="cards">
+          <div class="cardimgparent">
+            <img class="widthimg cardIMG" src="./images/preeningBuddy.jpg" alt="Parrot preening its feathers" />
+          </div>
+          <div class="cardTXT">
+            <h2>behaviours</h2>
+            <button>Read more</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="cardparent2">
+        <div class="cards">
+          <div class="cardimgparent">
+            <img class="widthimg cardIMG" src="./images/sickBuddy.jpg" alt="Parrot receiving care and health monitoring" style="width:100%;height: auto;"/>
+          </div>
+          <div class="cardTXT">
+            <h2>Awareness concerns</h2>
+            <button>Read more</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="aboutTitle">
+      <div class="half">
+        <h2 id="aboutTitle">More about this</h2>
+        <p class="aboutCopy">
+          Hi there! This is me and my birdie, Ostafandy. While caring for him, I noticed that most parrot care websites were either cluttered with ads or seriously outdated. On top of that, there are barely any reliable resources in my native language, Arabic—which was my biggest motivation for starting this project.<br><br>I decided to build the kind of clean, modern guide I wish I had from the start. Even if I'm not sure how many people will find it, my goal is simple: if it helps improve the life of even one bird, it was completely worth it.
+        </p>
+      </div>
+      <div class="half">
+        <img src="./images/meAndMyBirdie.jpg" alt="The creator with his parrot, Ostafandy" id="meAndMyBirdie">
+      </div>
+    </section>
+
+    <section id="section2" aria-label="Parrot facts">
+      <div id="boardParent">
+        <div id="board">
+          <h2>Random fun fact</h2>
+          <h3 class="boardPrompt">Did you know that, training your parrot helps with</h3>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footerGrid">
+      <div class="footerBrand">
+        <img src="./images/parrot-foot.png" alt="" />
+        <div>
+          <strong>Parrot-topia</strong>
+          <p>Helpful information for happier, healthier birds.</p>
+        </div>
+      </div>
+
+      <nav class="footerNav" aria-label="Footer navigation">
+        <h2>Explore</h2>
+        <a href="#Topics">Topics</a>
+        <a href="#about">About</a>
+        <a href="#top">Back to top ↑</a>
+      </nav>
+
+      <nav class="footerNav" aria-label="Creator links">
+        <h2>More</h2>
+        <a href="https://aashaker.github.io/folio">Made by AAShaker</a>
+        <a href="https://aashaker.github.io/folio/contact">Contact</a>
+      </nav>
     </div>
-  </div>
 
-
-  
+    <div class="footerBottom">
+      <p>General guidance only — this site does not replace an avian veterinarian.</p>
+      <p>© 2026 Parrot-topia</p>
+      <p>Still under construction</p>
+    </div>
+  </footer>
 
 
   <script src="./Script.js"></script>

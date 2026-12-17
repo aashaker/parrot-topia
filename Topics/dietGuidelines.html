@@ -1,45 +1,46 @@
 <!DOCTYPE html>
-<html lang="">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Learn the basics of a balanced parrot diet, including chop, pellets, seeds, and practical feeding guidance." />
+  <link rel="stylesheet" href="./style.css?v=3" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Badeen+Display&display=swap" rel="stylesheet" />
 
-  <title>What is a good diet</title>
+  <title>What Is a Healthy Diet for Parrots? | Parrot-topia</title>
 </head>
-  <body>
+  <body id="top">
     <header>        
-      <nav>
+      <nav aria-label="Main navigation">
     <div>
-      <img id="navLogo" src="../images/parrot-foot.png" alt="parrot foot logo" />
-      <h3 class="badeen" id="navTitle">Parrot-topia</h3>
+      <img id="navLogo" src="../images/parrot-foot.png" alt="" />
+      <span class="badeen" id="navTitle">Parrot-topia</span>
     </div>
     <div>
-      <a href="#banner">Banner</a>
-      <a href="#cardsParent">Topics</a>
-      <a href="#boardParent">Facts</a>
+      <a href="#topHeading">Introduction</a>
+      <a href="#article">Article</a>
+      <a href="#sources">Sources</a>
     </div>
   </nav>
-  <div class="topHeading">
+  <div class="topHeading" id="topHeading">
 
     <div id="half1">
-        <div class="back" onclick="window.location.href='../index.html'">
+        <a class="back" href="../index.html">
 <svg class="backicon" width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="Arrow / Arrow_Left_MD">
 <path id="Vector" d="M19 12H5M5 12L11 18M5 12L11 6" stroke="#3b4a2f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </svg>   <p>Back to Topics</p>
-  </div>
+        </a>
   <div class="cata">
     <img src="https://www.svgrepo.com/show/488037/plant.svg" alt="Plant icon">
     <p>Category</p>
   </div>
-  <h1 class="badeen">Test topic</h1>
-  <h3>Explores what is a good diet,concepts like chop, and common mistake</h3>
+  <h1 class="badeen">A Healthy Diet for Parrots</h1>
+  <p class="subtitle">Explore balanced feeding, chop, pellets, seeds, and common diet mistakes.</p>
     </div>
 
     <div id="half2">
@@ -49,8 +50,8 @@
 
 </header>
     <main>
-      <article>
-        <h3>What is a balanced diet?</h3>
+      <article id="article">
+        <h2>What is a balanced diet?</h2>
         <p>
           A balanced diet is not about having as many vitamins as possible in one meal. It is more about
           making sure your bird gets enough nutrients consistently and absorbs them properly. A chop can contain
@@ -64,7 +65,7 @@
           works for every situation.
         </p>
 
-        <h3>What is chop?</h3>
+        <h2>What is chop?</h2>
         <p>
           Parrot chop is essentially a mix of safe vegetables chopped together and provided to your bird. It has its
           flaws, but it is still one of the most common ways to feed a parrot fresh vegetables.
@@ -76,7 +77,7 @@
           fats, carbohydrates, and protein.
         </p>
 
-        <h3>What about an all-seed diet?</h3>
+        <h2>What about an all-seed diet?</h2>
         <p>
           An all-seed diet is a poor choice because it is high in fat, can lead to obesity, fatty liver disease, and
           other serious health problems. Although some people say seeds are what birds eat in the wild, that ignores
@@ -87,7 +88,7 @@
           Seeds also often lack important nutrients like calcium, vitamin A, and amino acids.
         </p>
 
-        <h3>Ive heard of pellets: what are they?</h3>
+        <h2>I've heard of pellets: what are they?</h2>
         <p>
           Pellets are the parrot equivalent of dog or cat kibble. They are scientifically formulated foods designed
           to be nutritionally complete for parrots.
@@ -98,20 +99,20 @@
           benefit from a range of tastes and food structures.
         </p>
 
-        <h3>So what is the golden rule?</h3>
+        <h2>So what is the golden rule?</h2>
         <p>
           Most resources suggest roughly 70% to 80% pellets and 20% to 30% vegetables, with seeds kept to a snack
           because of their high fat content.
         </p>
 
-        <h3>What if pellets are not an option?</h3>
+        <h2>What if pellets are not an option?</h2>
         <p>
           In many cases, pellets are not available, are too expensive, or are sold in untrustworthy packaging. When
           that happens, a good replacement is to focus on sprouts, legumes, and whole grains instead of relying on a
           seed-heavy diet.
         </p>
 
-        <h3>Sources</h3>
+        <h2 id="sources">Sources</h2>
         <ul>
           <li><a href="https://www.harrisonsbirdfoods.com/wp-content/uploads/2026/09/CHOP-917.pdf">Harrison's Bird Foods - Chop guide</a></li>
           <li><a href="https://veterinarypartner.vin.com/default.aspx?pid=19239&catId=254004&id=10891591">Veterinary Partner - Avian nutrition</a></li>
@@ -121,6 +122,35 @@
         </ul>
       </article>
     </main>
-    <footer></footer>
+    <footer>
+      <div class="footerGrid">
+        <div class="footerBrand">
+          <img src="../images/parrot-foot.png" alt="" />
+          <div>
+            <strong>Parrot-topia</strong>
+            <p>Helpful information for happier, healthier birds.</p>
+          </div>
+        </div>
+
+        <nav class="footerNav" aria-label="Footer navigation">
+          <h2>Explore</h2>
+          <a href="../index.html#Topics">Topics</a>
+          <a href="../index.html#about">About</a>
+          <a href="#top">Back to top ↑</a>
+        </nav>
+
+        <nav class="footerNav" aria-label="Creator links">
+          <h2>More</h2>
+          <a href="https://aashaker.github.io/folio">Made by AAShaker</a>
+          <a href="https://aashaker.github.io/folio/contact">Contact</a>
+        </nav>
+      </div>
+
+      <div class="footerBottom">
+        <p>General guidance only — this site does not replace an avian veterinarian.</p>
+        <p>© 2026 Parrot-topia</p>
+        <p>Still under construction</p>
+      </div>
+    </footer>
   </body>
 </html>

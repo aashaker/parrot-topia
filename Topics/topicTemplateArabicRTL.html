@@ -3,13 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css" />
+    <meta name="description" content="دليل مبسط باللغة العربية للتعرّف على رعاية الببغاوات واحتياجاتها." />
+    <link rel="stylesheet" href="./style.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Badeen+Display&display=swap" rel="stylesheet" />
 
-    <title>موضوع عربي</title>
+    <title>دليل رعاية الببغاوات | Parrot-topia</title>
     <style>
       html, body {
         direction: rtl;
@@ -34,6 +35,20 @@
         flex-direction: row;
         flex-wrap: nowrap;
         gap: 12px;
+      }
+
+      .footerBrand {
+        flex-direction: row-reverse;
+        text-align: right;
+      }
+
+      .footerNav {
+        align-items: flex-end;
+        text-align: right;
+      }
+
+      .footerBottom p:last-child {
+        text-align: left;
       }
 
       .back {
@@ -103,12 +118,12 @@
           margin-top: 14px;
         }
 
-        .topHeading h3 {
+        .topHeading .subtitle {
           grid-area: subtitle;
           margin: 8px 0 20px;
         }
 
-        #half1 > p {
+        #half1 > p:not(.subtitle) {
           grid-area: description;
           margin: 0;
           line-height: 1.6;
@@ -133,9 +148,33 @@
 
       @media (max-width: 700px) {
         nav {
-          align-items: stretch;
-          flex-direction: column;
+          flex-wrap: wrap;
+          align-items: center;
+          flex-direction: row;
+          gap: 8px;
+          padding: 8px 16px;
+        }
+
+        nav div {
           gap: 12px;
+        }
+
+        nav div:first-child {
+          justify-content: center;
+        }
+
+        nav div:last-child {
+          width: 100%;
+          justify-content: space-around;
+          gap: 8px;
+          padding-bottom: 8px;
+        }
+
+        nav a {
+          padding: 0;
+          border-radius: 0;
+          background: transparent;
+          text-decoration: none;
         }
 
         .brand {
@@ -170,28 +209,28 @@
   </head>
   <body>
     <header>
-      <nav>
+      <nav aria-label="التنقل الرئيسي">
         <div class="brand">
-          <h3 class="badeen" id="navTitle">Parrot-topia</h3>
-          <img id="navLogo" src="../images/parrot-foot.png" alt="شعار طائر الببغاء" />
+          <span class="badeen" id="navTitle">Parrot-topia</span>
+          <img id="navLogo" src="../images/parrot-foot.png" alt="" />
         </div>
         <div>
-          <a href="#banner">البانر</a>
-          <a href="#cardsParent">الموضوعات</a>
-          <a href="#boardParent">الحقائق</a>
+          <a href="#topHeading">المقدمة</a>
+          <a href="#article">المحتوى</a>
+          <a href="../index.html">الرئيسية</a>
         </div>
       </nav>
 
-      <div class="topHeading">
+      <div class="topHeading" id="topHeading">
         <div id="half1">
-          <div class="back" onclick="window.location.href='../index.html'">
+          <a class="back" href="../index.html">
             <svg class="backicon" width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="عودة">
               <g id="Arrow / Arrow_Left_MD">
                 <path id="Vector" d="M19 12H5M5 12L11 18M5 12L11 6" stroke="#3b4a2f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
               </g>
             </svg>
             <p>العودة إلى الموضوعات</p>
-          </div>
+          </a>
 
           <div class="cata">
             <img src="https://www.svgrepo.com/show/488037/plant.svg" alt="أيقونة النبات" />
@@ -199,7 +238,7 @@
           </div>
 
           <h1 class="badeen">موضوع تجريبي</h1>
-          <h3>هذا نص عربي نموذجّي يوضح شكل العنوان الفرعي في الصفحة.</h3>
+          <p class="subtitle">هذا نص عربي نموذجّي يوضح شكل العنوان الفرعي في الصفحة.</p>
           <p>
             هذا نص عربي توضيحي يساعد على تصور مظهر الصفحة عند استخدام الاتجاه من اليمين إلى اليسار،
             مع توازن بين السهولة القراءة والهوية البصرية نفسها للمشروع.
@@ -213,13 +252,44 @@
     </header>
 
     <main>
-      <h3>محتوى عربي تجريبي</h3>
-      <p>
-        يمكن استخدام هذا القسم لكتابة مقدمة أو شرح إضافي للموضوع، مع الحفاظ على التنسيق العام
-        للصفحة وتناسق الحقول البصرية في الموقع.
-      </p>
+      <article id="article">
+        <h2>محتوى عربي تجريبي</h2>
+        <p>
+          يمكن استخدام هذا القسم لكتابة مقدمة أو شرح إضافي للموضوع، مع الحفاظ على التنسيق العام
+          للصفحة وتناسق الحقول البصرية في الموقع.
+        </p>
+      </article>
     </main>
 
-    <footer></footer>
+    <footer>
+      <div class="footerGrid">
+        <div class="footerBrand">
+          <img src="../images/parrot-foot.png" alt="" />
+          <div>
+            <strong>Parrot-topia</strong>
+            <p>معلومات مفيدة لطيور أكثر صحة وسعادة.</p>
+          </div>
+        </div>
+
+        <nav class="footerNav" aria-label="تنقل ذيل الصفحة">
+          <h2>استكشف</h2>
+          <a href="../index.html#Topics">الموضوعات</a>
+          <a href="../index.html#about">عن المشروع</a>
+          <a href="#top">العودة للأعلى ↑</a>
+        </nav>
+
+        <nav class="footerNav" aria-label="روابط المنشئ">
+          <h2>المزيد</h2>
+          <a href="https://aashaker.github.io/folio">من إعداد AAShaker</a>
+          <a href="https://aashaker.github.io/folio/contact">تواصل</a>
+        </nav>
+      </div>
+
+      <div class="footerBottom">
+        <p>إرشادات عامة فقط — لا تُعد بديلاً لطبيب الطيور المختص.</p>
+        <p>© 2026 Parrot-topia</p>
+        <p>الموقع ما زال قيد الإنشاء</p>
+      </div>
+    </footer>
   </body>
 </html>
